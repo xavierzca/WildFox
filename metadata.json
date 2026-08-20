@@ -1,0 +1,6 @@
+{
+  "name": "Wildfox",
+  "description": "Decentralized video and podcast streaming platform on Aptos blockchain using Shelby Protocol for media storage and delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
